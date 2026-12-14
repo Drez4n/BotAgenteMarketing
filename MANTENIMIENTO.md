@@ -1,0 +1,7 @@
+# Revisión de fuentes
+
+1. Consulta la fuente original gratuita y confirma autoría, método, fecha, país y alcance. No atribuyas a una persona lo que solo comunica su empresa. Si solo se dispone del índice o resumen, indica ese límite. Descarta duplicados, promesas sin prueba y homónimos.
+2. Antes de usar precios, interfaces, modelos o normativa, comprueba documentación oficial vigente. Revisa cambios de plataforma y de IA cada semana. Rota ventas, estrategia y operaciones por trimestre. Revisa anualmente principios duraderos. La frecuencia orienta la revisión y no garantiza que cada fuente haya cambiado.
+3. Para cada ficha conserva enlace, fecha si consta, clasificación de evidencia, límite y prueba propuesta. Al editar conserva anclas anteriores. Para añadir asigna el siguiente código libre de la serie f, c o p y enlázalo desde el departamento correspondiente. Mantén las referencias relativas dentro de la skill. Documenta el periodo y la comparación de cada cifra. No presentes cálculos inventados como casos.
+4. Contrasta dominios de proveedor con evidencia independiente. Si una afirmación es dudosa, no la uses para proyectar ventas. Para auditorías de clientes emplea solo datos autorizados en un espacio privado separado. No guardes conjuntos de entrenamiento ni transcripciones completas aquí.
+5. Ejecuta `python3 herramientas/biblioteca.py`, revisa recuentos, README y copia portátil, y verifica el diff antes de publicar. No sobrescribas ediciones de otras personas. El repositorio y las versiones instaladas del plugin tienen ciclos distintos.

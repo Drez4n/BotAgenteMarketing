@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Criterio de Agencia · Biblioteca</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#113741;font:16px/1.55 system-ui}header{background:#103744;color:#fff}header div,main{max-width:1070px;margin:auto;padding:26px}header b{color:#8ce5c8}h1{font:normal clamp(32px,5vw,52px)/1.1 Georgia;margin:20px 0 8px}header p{margin:8px 0 20px}form{display:flex;gap:8px;flex-wrap:wrap}select,input,button{padding:12px;border:1px solid #d5dad3;border-radius:6px;color:#103744;background:white;font:inherit;min-width:0}input{flex:1 1 270px}button{background:#90eacb;cursor:pointer;border:none}button:hover{background:#c9f3e5}small{font-size:13px}details{border-bottom:1px solid #cfd7ce}summary{cursor:pointer;display:flex;align-items:baseline;gap:14px;padding:17px 0;font-weight:600;list-style:none}summary:after{content:'+';margin-left:auto;color:#187464}details[open] summary:after{content:'−'}summary span{font-size:12px;min-width:75px;color:#256a5b;text-transform:uppercase;letter-spacing:1px}article{padding:0 12px 23px 89px;max-width:820px}article p{white-space:pre-line;margin-top:0}a{color:#146653;font-weight:bold}aside{font-size:14px;color:#325957;margin:0 0 8px}#count{font-weight:bold;margin:10px 0}main>button{margin-top:20px}@media(max-width:640px){header div,main{padding:18px}article{padding-left:0}summary{gap:7px}summary span{min-width:61px;font-size:10px}select,input{width:100%}}
+</style>
+<header><div><b>◆ Criterio de Agencia</b><h1>Biblioteca de decisiones</h1><p>Busca un problema, una empresa o un método. Todos los términos deben aparecer en la misma entrada.</p>
+<form><input aria-label="Buscar" type="search" placeholder="Ej. margen, reservas, Kenia…" autocomplete="off"><select aria-label="Tipo" id="type"><option value="">Todos los tipos</option></select><select id="area" aria-label="Departamento"><option value="">Todas las áreas</option></select><button type="reset">Limpiar</button></form></div></header>
+<main><aside>Los departamentos muestran las lecturas seleccionadas para el diagnóstico. Para buscar en todos los casos y fórmulas, elige «Todas las áreas».</aside>
+<small>A · síntesis de estudios &nbsp; B · investigación &nbsp; C · caso o asociación &nbsp; D · método profesional &nbsp; O · fuente oficial. Las pruebas propuestas son hipótesis. Revisa la vigencia antes de actuar.</small>
+<div id="count" aria-live="polite"></div><section></section><button id="more">Mostrar más</button></main>
+<script>
+const records=/*REGISTROS*/,q=s=>document.querySelector(s),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),texts=records.map(r=>norm(r.flat().join(' ')))
+for(const k of new Set(records.map(r=>r[0])))q('#type').add(new Option(k,k))
+for(const a of [...new Set(records.flatMap(r=>r[4]))].sort())q('#area').add(new Option(a,a))
+let chosen=[],cursor=0
+function put(parent,tag,value){let el=document.createElement(tag);el.textContent=value;parent.append(el);return el}
+function step(){for(const [kind,title,body,url,areas,code] of chosen.slice(cursor,cursor+25)){
+ const d=put(q('section'),'details',''),s=put(d,'summary','');put(s,'span',kind);s.append(document.createTextNode(title));const a=put(d,'article','')
+ put(a,'aside',[code.toUpperCase(),...areas].join(' · '));put(a,'p',body)
+ if(url){let link=put(a,'a','Abrir fuente ↗');link.href=url;link.target='_blank';link.rel='noopener noreferrer'}
+}cursor+=25;q('#more').hidden=cursor>=chosen.length}
+function run(){let terms=norm(q('input').value.trim()).split(/\s+/),type=q('#type').value,area=q('#area').value
+ chosen=records.filter((r,i)=>(!type||type===r[0])&&(!area||r[4].includes(area))&&terms.every(w=>texts[i].includes(w)))
+ q('#count').textContent=chosen.length?chosen.length+' resultados':'Sin coincidencias. Prueba otra palabra o quita un filtro.';q('section').replaceChildren();cursor=0;step()}
+q('#more').onclick=step;q('form').oninput=run;q('form').onreset=()=>setTimeout(run);q('form').onsubmit=e=>e.preventDefault();run()
+</script></html>

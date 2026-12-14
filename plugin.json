@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agencia-criterio",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "description": "Asesor de agencia con fuentes y pruebas para decidir sobre captación, ventas, procesos e IA.",
   "author": {
     "name": "Criterio de Agencia"

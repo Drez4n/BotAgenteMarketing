@@ -1,45 +1,39 @@
-# Criterio de Agencia
+# Criterio de Agencia · 2.0
 
-Guía en español para tomar decisiones de marketing, ventas, publicidad e inteligencia artificial. Incluye una skill reutilizable y una biblioteca con fuentes y ejemplos.
+Un asesor en español para detectar dónde pierde oportunidades o margen un negocio y decidir qué cambio merece la pena probar.
 
-**[Consultar la guía](skills/consultar-agencia/references/guia.md)** · [Instrucciones del asesor](skills/consultar-agencia/SKILL.md) · [Descargar el proyecto](https://github.com/Drez4n/BotAgenteMarketing/archive/refs/heads/main.zip)
+**[Empezar el diagnóstico](skills/consultar-agencia/references/diagnostico.md)** · **[Descargar el buscador](https://raw.githubusercontent.com/Drez4n/BotAgenteMarketing/main/biblioteca.html)** · **[Descargar las calculadoras](https://raw.githubusercontent.com/Drez4n/BotAgenteMarketing/main/calculadoras.html)** · [Proyecto completo en ZIP](https://github.com/Drez4n/BotAgenteMarketing/archive/refs/heads/main.zip)
 
-## Biblioteca por departamentos
+Guarda los archivos HTML y ábrelos en tu navegador. Si se muestra el código, pulsa Ctrl+S o descarga el ZIP y descomprímelo. Los cálculos y búsquedas se ejecutan en tu dispositivo. Los enlaces a fuentes externas requieren conexión.
 
-**109 fichas de decisión · 6 ejemplos del archivo de Romuald Fons · 114 enlaces de fuente distintos** al 14 de diciembre de 2026.
+## Tres consultas para empezar
 
-[Seis casos resueltos](skills/consultar-agencia/references/guia.md#casos) · [Red de referentes](skills/consultar-agencia/references/guia.md#red) · [Ejemplos de Romuald Fons](skills/consultar-agencia/references/guia.md#archivo)
+- **«Tenemos más contactos pero menos ventas».** Revisa [el coste por venta y la asistencia](skills/consultar-agencia/references/guia.md#casos) y [los criterios de ventas](skills/consultar-agencia/references/diagnostico.md#d04).
+- **«¿Podemos aceptar otro cliente?»** Calcula [margen, caja y ocupación](skills/consultar-agencia/references/calculos.md). Prueba el escenario en el que el cliente principal paga tarde.
+- **«¿Deberíamos automatizar la atención?»** Contrasta [la evidencia sobre IA](skills/consultar-agencia/references/internacional.md#f157) con [resultados observados](skills/consultar-agencia/references/casos.md#ia). Cronometra también la revisión.
 
-| Área | Para qué sirve | Fichas |
-|---|---|---:|
-| [Estrategia, especialización y oferta](skills/consultar-agencia/references/guia.md#oferta) | Elegir un segmento y comprobar por qué compraría | 6 |
-| [Captación B2B, contenidos y correo](skills/consultar-agencia/references/guia.md#captacion) | Pasar de empresas objetivo a reuniones cualificadas | 9 |
-| [Ventas consultivas, negociación y CRM](skills/consultar-agencia/references/guia.md#ventas) | Saber qué oportunidades avanzan y cuánto podrían facturar | 11 |
-| [Publicidad, atribución y analítica](skills/consultar-agencia/references/guia.md#publicidad) | Explicar diferencias entre plataformas, CRM y ventas reales | 11 |
-| [SEO local, contenidos y buscadores con IA](skills/consultar-agencia/references/guia.md#visibilidad) | Diagnosticar pérdidas de demanda y decidir qué publicar | 11 |
-| [Experiencia, comercio electrónico y consentimiento](skills/consultar-agencia/references/guia.md#conversion) | Detectar fricción antes de aumentar la inversión | 6 |
-| [Incorporación, fidelización y crecimiento del cliente](skills/consultar-agencia/references/guia.md#entrega) | Convertir lo vendido en resultados observables | 8 |
-| [Finanzas, precios y capacidad de agencia](skills/consultar-agencia/references/guia.md#finanzas) | Evitar crecer en facturación mientras cae el margen | 6 |
-| [Dirección de proyectos y operaciones](skills/consultar-agencia/references/guia.md#operaciones) | Definir responsabilidades y cumplir plazos | 7 |
-| [IA aplicada, datos y supervisión](skills/consultar-agencia/references/guia.md#ia) | Probar el ahorro sin perder calidad | 5 |
-| [Fundamentos](skills/consultar-agencia/references/guia.md#fundamentos) | Consultar las primeras guías de expertos y empresas | 29 |
+## Biblioteca · 14 de diciembre de 2026
 
-## Cómo usarlo con tu equipo
+| Recurso | Contenido |
+|---|---|
+| [Diagnóstico](skills/consultar-agencia/references/diagnostico.md) | 15 departamentos, 12 sectores, ejemplo inmobiliario y plan de 30, 60 y 90 días |
+| [Guía](skills/consultar-agencia/references/guia.md) y [ampliación internacional](skills/consultar-agencia/references/internacional.md) | 165 fichas de decisión, con fuente, interpretación y prueba de agencia |
+| [Investigaciones y casos](skills/consultar-agencia/references/casos.md) | 40 experiencias de investigación y 70 casos publicados por proveedores |
+| [Directorio](skills/consultar-agencia/references/referentes.md) | 159 autores, investigadores, entrevistados y creadores de métodos con referencia |
+| [Plantillas](skills/consultar-agencia/references/plantillas.md) | 32 modelos para copiar y completar en privado |
+| [Fórmulas](skills/consultar-agencia/references/calculos.md) | 15 cálculos con ejemplos ficticios |
+| [Archivo](skills/consultar-agencia/references/guia.md#archivo) | Seis aplicaciones de guías de Romuald Fons |
 
-En un chat con acceso web, pega la siguiente petición. Si el chat no puede leer GitHub, descarga la guía y adjúntala.
+Las 322 entradas del buscador son fichas, casos, plantillas y fórmulas. Se contabilizan por separado. Los ejemplos de archivo y los casos ficticios no se cuentan como experiencias verificadas. Hay 278 enlaces externos distintos en los documentos de referencia. Los resultados promocionales son declaraciones de los proveedores. Las fuentes antiguas sirven de contexto histórico o fundamento metodológico.
 
-> Consulta https://raw.githubusercontent.com/Drez4n/BotAgenteMarketing/main/skills/consultar-agencia/references/guia.md y aplica sus criterios a mi caso. Distingue los hechos de tus hipótesis. Recomienda una prueba gratuita, un responsable, una métrica y un criterio de decisión. Cita fuentes y señala qué queda por verificar. Mi pregunta es ¿por qué tenemos más contactos y menos ventas?
+## Consultar desde otro chat
 
-En un cliente compatible con skills, importa la carpeta completa `skills/consultar-agencia`, incluida `references`. El asesor consulta la guía pública cuando tiene acceso y mantiene una copia local para el resto de casos. No necesita Google Drive. Este repositorio contiene instrucciones y documentos, sin un servidor de chat ni ejecución autónoma.
+En un cliente compatible con skills importa la carpeta [consultar-agencia](skills/consultar-agencia) completa, con sus referencias. Para un chat con acceso web también puedes copiar esta petición.
 
-## Por dónde empezar
+> Usa https://raw.githubusercontent.com/Drez4n/BotAgenteMarketing/main/skills/consultar-agencia/references/diagnostico.md para localizar las fichas de mi problema. Contrasta las fuentes originales. Distingue los hechos de tus hipótesis y propón una prueba gratuita con responsable, métrica y criterio para decidir. Si no puedes verificar algún dato, indícalo. Mi consulta es…
 
-- **Oferta y captación**. Contrasta qué alternativa usa el cliente, qué valora y dónde abandona.
-- **Publicidad y ventas**. Separa ventas únicas, conversiones atribuidas y ventas adicionales.
-- **Automatización**. Prueba tareas con datos ficticios antes de permitir acciones en cuentas reales.
+Si el chat no accede a GitHub, adjunta los documentos Markdown relevantes del ZIP. Este repositorio distribuye material de consulta y una skill. Instalar el complemento privado de otra cuenta requiere permisos independientes.
 
-## Mantenimiento
+## Mantenimiento y privacidad
 
-Actualiza la guía con cada fuente, su fecha si consta, alcance, evidencia y una prueba propia. Marca las experiencias individuales y revisa cambios de producto en documentación oficial. Comprueba los enlaces y evita duplicados. Las copias descargadas corresponden a su versión.
-
-El repositorio es público. Mantén fuera informes internos, datos de clientes, identificadores reales y credenciales.
+Consulta [criterios de revisión](MANTENIMIENTO.md). Los datos identificativos, credenciales, historiales y métricas privadas de clientes deben permanecer fuera del repositorio. Las descargas conservan la versión de su fecha. Tras actualizar los documentos, ejecuta `python3 herramientas/biblioteca.py` para regenerar el buscador local.
