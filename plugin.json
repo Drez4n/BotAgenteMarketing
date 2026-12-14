@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agencia-criterio",
+  "version": "1.1.0",
+  "description": "Asesor de agencia con fuentes y pruebas para decidir sobre captación, ventas, procesos e IA.",
+  "author": {
+    "name": "Criterio de Agencia"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Criterio de Agencia",
+        "developerName": "Criterio de Agencia",
+        "shortDescription": "Marketing, ventas e IA",
+        "longDescription": "Consulta una guía en español sobre estrategia, publicidad, medición, ventas y automatización. Recibe un diagnóstico, una prueba y fuentes con sus limitaciones.",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Tenemos más contactos pero menos ventas. ¿Qué investigarías primero?",
+          "¿Cómo comprobar si Meta y X cuentan dos veces la misma venta?",
+          "¿Qué parte de la atención al cliente automatizarías primero?"
+        ]
+      }
+    }
+  }
+}
