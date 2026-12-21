@@ -12,19 +12,19 @@ Guarda los archivos HTML y ábrelos en tu navegador. Si se muestra el código, p
 - **«¿Podemos aceptar otro cliente?»** Calcula [margen, caja y ocupación](skills/consultar-agencia/references/calculos.md). Prueba el escenario en el que el cliente principal paga tarde.
 - **«¿Deberíamos automatizar la atención?»** Contrasta [la evidencia sobre IA](skills/consultar-agencia/references/internacional.md#f157) con [resultados observados](skills/consultar-agencia/references/casos.md#ia). Cronometra también la revisión.
 
-## Biblioteca · 14 de diciembre de 2026
+## Biblioteca · 21 de diciembre de 2026
 
 | Recurso | Contenido |
 |---|---|
 | [Diagnóstico](skills/consultar-agencia/references/diagnostico.md) | 15 departamentos, 12 sectores, ejemplo inmobiliario y plan de 30, 60 y 90 días |
-| [Guía](skills/consultar-agencia/references/guia.md) y [ampliación internacional](skills/consultar-agencia/references/internacional.md) | 165 fichas de decisión, con fuente, interpretación y prueba de agencia |
+| [Guía](skills/consultar-agencia/references/guia.md) y [ampliación internacional](skills/consultar-agencia/references/internacional.md) | 169 fichas de decisión, con fuente, interpretación y prueba de agencia |
 | [Investigaciones y casos](skills/consultar-agencia/references/casos.md) | 40 experiencias de investigación y 70 casos publicados por proveedores |
-| [Directorio](skills/consultar-agencia/references/referentes.md) | 159 autores, investigadores, entrevistados y creadores de métodos con referencia |
+| [Directorio](skills/consultar-agencia/references/referentes.md) | 161 autores, investigadores, entrevistados y creadores de métodos con referencia |
 | [Plantillas](skills/consultar-agencia/references/plantillas.md) | 32 modelos para copiar y completar en privado |
 | [Fórmulas](skills/consultar-agencia/references/calculos.md) | 15 cálculos con ejemplos ficticios |
 | [Archivo](skills/consultar-agencia/references/guia.md#archivo) | Seis aplicaciones de guías de Romuald Fons |
 
-Las 322 entradas del buscador son fichas, casos, plantillas y fórmulas. Se contabilizan por separado. Los ejemplos de archivo y los casos ficticios no se cuentan como experiencias verificadas. Hay 278 enlaces externos distintos en los documentos de referencia. Los resultados promocionales son declaraciones de los proveedores. Las fuentes antiguas sirven de contexto histórico o fundamento metodológico.
+Las 326 entradas del buscador son fichas, casos, plantillas y fórmulas. Se contabilizan por separado. Los ejemplos de archivo y los casos ficticios no se cuentan como experiencias verificadas. Hay 282 enlaces externos distintos en los documentos de referencia. Los resultados promocionales son declaraciones de los proveedores. Las fuentes antiguas sirven de contexto histórico o fundamento metodológico.
 
 ## Consultar desde otro chat
 

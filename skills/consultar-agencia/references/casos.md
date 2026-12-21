@@ -369,7 +369,7 @@ Al retirar anuncios de marca no se detectó beneficio de mantenerlos a corto pla
 
 En tareas conocidas de desarrolladores experimentados, permitir herramientas de IA de principios de 2025 alargó el trabajo un 19 % de media.
 
-**Qué comprobar en tu negocio.** Cronometra también revisión e integración. El resultado no predice el rendimiento de modelos actuales.
+**Qué comprobar en tu negocio.** Cronometra también revisión e integración. El resultado no predice el rendimiento de modelos actuales. En febrero de 2026, METR explicó por qué la selección de participantes dificulta medir el efecto en su nuevo experimento. Véase la [ficha sobre selección de tareas](internacional.md#f167).
 
 <a name="comercio"></a>
 ## Comercio · 27 casos

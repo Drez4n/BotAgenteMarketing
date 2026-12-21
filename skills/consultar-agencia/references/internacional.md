@@ -523,3 +523,43 @@ La protección desde el diseño exige considerar riesgos y datos por defecto des
 La guía combina medidas organizativas y técnicas para los datos personales.
 
 **Prueba de agencia.** Comprueba con perfiles ficticios que una persona asignada al cliente A no pueda abrir datos del B. Revisa y revoca accesos al terminar el proyecto.
+
+## IA y organización del trabajo
+
+<a name="f166"></a>
+### ¿Por qué tarea semanal empezar a probar la IA?
+
+[Jon Hernández · entrevista de Manuel Moreno en TreceBits · 8 jun 2026](https://www.trecebits.com/entrevista-jon-hernandez-inteligencia-artificial/) · **D**
+
+Hernández propone elegir una tarea habitual que consuma mucho tiempo, como preparar informes. La entrevista presenta su libro y recomienda una suscripción. Es un consejo profesional sin medición del ahorro.
+
+**Prueba de agencia.** Anota frecuencia y minutos por ejecución en una hoja de cálculo. Si cinco informes de 20 minutos ocupan más que una presentación de una hora, prueba primero los informes. Usa datos ficticios y un asistente ya disponible. Cuenta las correcciones y descarta el cambio si empeora la precisión.
+
+<a name="f167"></a>
+### ¿Qué tareas se quedaron fuera de la prueba de productividad?
+
+[METR · revisión del diseño experimental · 24 feb 2026](https://metr.org/blog/2026-02-24-uplift-update/) · **B**
+
+En el seguimiento del [estudio de programación de 2025](casos.md#c040), algunos desarrolladores evitaban participar si podían tener que trabajar sin IA. También cambió la remuneración. METR advierte que estos datos apenas permiten estimar cuánto cambió la productividad. El resultado anterior tampoco se puede trasladar a una agencia.
+
+**Prueba de agencia.** Antes de invitar al equipo, registra en una hoja todas las tareas aptas por tipo y dificultad. Si de 20 propuestas solo se prueban ocho y faltan todas las complejas, informa del resultado de esas ocho y deja pendiente el resto. Anota motivos de exclusión sin identificar personas.
+
+## Privacidad y medición publicitaria
+
+<a name="f168"></a>
+### ¿Cambiar el enmascaramiento de Clarity protege grabaciones anteriores?
+
+[Microsoft Learn · Clarity · 14 dic 2026](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-masking) · **O**
+
+Los cambios solo afectan a grabaciones nuevas y pueden tardar hasta una hora. El modo estricto oculta todo el contenido de la página. Los campos de entrada se ocultan en todos los modos. Esto no acredita por sí solo el cumplimiento legal.
+
+**Prueba de agencia.** En un entorno de prueba autorizado, escribe un código ficticio en un campo y repítelo en el texto de confirmación. Activa el modo estricto, deja pasar una hora y revisa una sesión nueva en Clarity. Si aparece el código, mantén la captura desactivada en producción. Revisa por separado los datos anteriores.
+
+<a name="f169"></a>
+### ¿Por qué los anuncios de X suman menos conversiones que su grupo?
+
+[X Business · medición agregada · consulta del 21 dic 2026](https://business.x.com/en/help/campaign-measurement-and-analytics/aggregated-measurement) · **O**
+
+X permite consultar conversiones agregadas por grupo o campaña. Por privacidad, ese dato agregado no se desglosa por anuncio. La diferencia entre niveles puede ser esperable y por sí sola no demuestra un fallo de la etiqueta.
+
+**Prueba de agencia.** En un informe existente de X Ads Manager, iguala evento, periodo y ventana de atribución. Si el grupo registra 12 conversiones y los anuncios suman nueve, conserva las tres restantes sin asignar. Evita elegir una creatividad ganadora repartiendo la diferencia a partes iguales.

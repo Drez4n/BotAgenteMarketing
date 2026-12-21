@@ -1,6 +1,6 @@
 # Red internacional de autores y especialistas
 
-159 personas vinculadas a fuentes públicas. Incluye equipos de investigación, autores, entrevistados y creadores de métodos. La referencia identifica el contexto de su aportación, no implica aval del asesor. Las entradas de J-PAL remiten a la evaluación donde figura el investigador.
+161 personas vinculadas a fuentes públicas. Incluye equipos de investigación, autores, entrevistados y creadores de métodos. La referencia identifica el contexto de su aportación, no implica aval del asesor. Las entradas de J-PAL remiten a la evaluación donde figura el investigador.
 
 - **A. Nilesh Fernando** · [India · contratación en Bengaluru](https://www.povertyactionlab.org/evaluation/online-job-portals-and-firm-hiring-india)
 - **Abdullah Almaatouq** · [¿Combinar personas e IA garantiza mejores decisiones?](https://www.nature.com/articles/s41562-024-02024-1)
@@ -81,6 +81,7 @@
 - **Joel Becker** · [METR · productividad en programación](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
 - **John Mueller** · [¿Dónde invertir ante cambios en la búsqueda?](https://www.aleydasolis.com/en/ai-search/interview-google-search-relations-team-search-trends-2027/)
 - **John Roberts** · [Increasing Firm Productivity through Management Consulting Services in India](https://www.povertyactionlab.org/evaluation/increasing-firm-productivity-through-management-consulting-services-india)
+- **Jon Hernández** · [Elegir una tarea semanal para probar la IA](https://www.trecebits.com/entrevista-jon-hernandez-inteligencia-artificial/)
 - **Jon Loomer** · [¿Un formulario enviado implica intención de compra?](https://www.jonloomer.com/assume-intent-meta-ads/) · [¿Por qué cambió el informe de clics?](https://www.jonloomer.com/qvt/click-attribution-reporting-update/) · [¿Qué revisar antes de bajar la puja de una ubicación?](https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/) · [¿Se puede priorizar la calidad del contacto en Meta?](https://www.jonloomer.com/qvt/lead-quality-preference/) · [¿Coincide el anuncio publicado con el aprobado?](https://www.jonloomer.com/meta-ai-generated-text-turned-off/)
 - **Jon Robinson** · [Kenia · comercio de proximidad](https://www.povertyactionlab.org/evaluation/credit-change-and-lost-sales-field-experiment-among-firms-kenya) · [Kenia · microempresas rurales](https://www.povertyactionlab.org/evaluation/savings-accounts-village-micro-entrepreneurs-kenya)
 - **Jonas Hjort** · [The Impact of Bid Training on Small Firm Growth in Liberia](https://www.povertyactionlab.org/evaluation/impact-bid-training-small-firm-growth-liberia)
@@ -96,6 +97,7 @@
 - **Les Binet** · [¿La campaña debe vender hoy o construir demanda?](https://ipa.co.uk/knowledge/publications-reports/the-long-and-the-short-of-it)
 - **Lindsey Raymond** · [¿Quién se beneficia más de la IA en soporte?](https://arxiv.org/abs/2304.11771)
 - **Lori Beaman** · [Kenia · comercio de proximidad](https://www.povertyactionlab.org/evaluation/credit-change-and-lost-sales-field-experiment-among-firms-kenya)
+- **Manuel Moreno** · [Entrevista a Jon Hernández en TreceBits](https://www.trecebits.com/entrevista-jon-hernandez-inteligencia-artificial/)
 - **Marcel Fafchamps** · [Etiopía, Tanzania y Zambia · empresas](https://www.povertyactionlab.org/evaluation/generating-social-connections-better-business-practices-among-firms-ethiopia-tanzania)
 - **Margaret McConnell** · [Ghana · cuentas Susu](https://www.povertyactionlab.org/evaluation/savings-account-labeling-and-financial-literacy-training-susu-customers)
 - **Maria Rosala** · [¿Qué método corresponde a la fase actual?](https://www.nngroup.com/articles/ux-research-cheat-sheet/)

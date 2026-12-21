@@ -99,6 +99,7 @@ Casos para contrastar → [C008](casos.md#c008) · [C039](casos.md#c039) · [C10
 - [¿Cómo contrastar las conversiones de X?](guia.md#f101) · O
 - [¿Una palabra clave en X indica intención de compra?](guia.md#f102) · O
 - [¿La campaña debe vender hoy o construir demanda?](internacional.md#f118) · D
+- [¿Por qué los anuncios de X suman menos conversiones que su grupo?](internacional.md#f169) · O
 
 <a name="d04"></a>
 ## 04 · Ventas
@@ -254,6 +255,7 @@ Casos para contrastar → [C040](casos.md#c040) · [C068](casos.md#c068) · [C07
 - [¿Combinar personas e IA garantiza mejores decisiones?](internacional.md#f157) · A
 - [¿Cómo revisar un borrador de IA?](internacional.md#f158) · D
 - [¿Qué conviene delegar a una herramienta?](internacional.md#f159) · D
+- [¿Por qué tarea semanal empezar a probar la IA?](internacional.md#f166) · D
 
 <a name="d10"></a>
 ## 10 · Automatización
@@ -296,6 +298,7 @@ Casos para contrastar → [C039](casos.md#c039) · [C053](casos.md#c053) · [C10
 - [¿Hace falta una entrevista o una medición?](internacional.md#f154) · D
 - [¿Qué método corresponde a la fase actual?](internacional.md#f155) · D
 - [¿Qué mapa necesita el equipo?](internacional.md#f156) · D
+- [¿Qué tareas se quedaron fuera de la prueba de productividad?](internacional.md#f167) · B
 
 <a name="d12"></a>
 ## 12 · Finanzas
@@ -369,6 +372,7 @@ Casos para contrastar → [C007](casos.md#c007) · [C028](casos.md#c028)
 - [¿Qué información cabe guardar en el CRM?](internacional.md#f163) · O
 - [¿Cuándo revisar un tratamiento nuevo?](internacional.md#f164) · O
 - [¿Cómo proteger la información entre clientes?](internacional.md#f165) · O
+- [¿Cambiar el enmascaramiento de Clarity protege grabaciones anteriores?](internacional.md#f168) · O
 
 <a name="sectores"></a>
 ## Sectores · 12 puntos de partida

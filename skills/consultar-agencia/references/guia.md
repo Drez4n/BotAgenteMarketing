@@ -1,6 +1,6 @@
 # Criterio de Agencia
 
-**109 fichas en esta guía y [56 fichas complementarias](internacional.md)** · Edición del 14 de diciembre de 2026
+**109 fichas en esta guía y [60 fichas complementarias](internacional.md)** · Edición del 21 de diciembre de 2026
 
 [Diagnóstico](diagnostico.md) · [110 casos documentados](casos.md) · [Plantillas](plantillas.md) · [Cálculos](calculos.md) · [Referentes](referentes.md)
 
